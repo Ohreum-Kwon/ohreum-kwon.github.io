@@ -206,6 +206,28 @@
     </article>
 
     <article class="feature reveal">
+      <div class="feature-media results-media">
+        <figure class="results">
+          <figcaption>Control-chart diagnosis accuracy · 2,100 validation charts, 7 classes</figcaption>
+          <div class="bar-row"><span class="bar-label">Nelson rules (textbook baseline)</span><span class="bar"><span class="bar-fill muted" style="width: 35.1%"></span></span><span class="bar-val">35.1%</span></div>
+          <div class="bar-row"><span class="bar-label">Gradient boosting, 13 features</span><span class="bar"><span class="bar-fill" style="width: 87.7%"></span></span><span class="bar-val">87.7%</span></div>
+          <div class="bar-row"><span class="bar-label">1D CNN, trained from scratch</span><span class="bar"><span class="bar-fill lime" style="width: 89.1%"></span></span><span class="bar-val">89.1%</span></div>
+          <div class="bar-row next"><span class="bar-label">Fine-tuned LLM (LoRA) · tool-using agent · RL (GRPO)</span><span class="bar-val">In progress</span></div>
+        </figure>
+      </div>
+      <div class="feature-body">
+        <span class="tag">Featured · In progress 2026</span>
+        <h3>SPC-Agent</h3>
+        <p>Teaching models and LLM agents to read manufacturing control charts the way a process engineer does: did the process go out of control, and how (a shift, drift, cycle, spike or change in spread)? Every system, from textbook Nelson rules to a fine-tuned LLM and an RL-trained tool-using agent, is scored on one shared evaluation harness with bootstrap confidence intervals, so no result is claimed without evidence.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">scikit-learn</span><span class="chip">LLM fine-tuning</span><span class="chip">AI agents</span><span class="chip">SPC</span></div>
+        <div class="feature-links">
+          <a class="more" href="https://github.com/Ohreum-Kwon/spc-agent" target="_blank" rel="noopener">View on GitHub
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature reveal">
       <div class="feature-media">
         <img class="wide" src="assets/samsung-exhibit.jpg" alt="Samsung R&amp;D Final Intern Project Exhibition group photo" loading="lazy">
         <img src="assets/samsung-team.jpg" alt="Oh Reum with a teammate at the exhibition" loading="lazy">
