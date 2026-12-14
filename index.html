@@ -186,6 +186,31 @@
     </div>
 
     <article class="feature reveal">
+      <div class="feature-media results-media">
+        <figure class="results decisions">
+          <figcaption>Access decisions · release-bot acting for Alice</figcaption>
+          <div class="dec-row"><span class="dec allow">ALLOW</span><span class="dec-what">POST /deployments/<wbr>staging</span><span class="dec-why">within scope</span></div>
+          <div class="dec-row"><span class="dec deny">DENY</span><span class="dec-what">POST /deployments/<wbr>production</span><span class="dec-why">beyond agent's ceiling</span></div>
+          <div class="dec-row"><span class="dec deny">DENY</span><span class="dec-what">Request for deploy:*</span><span class="dec-why">wildcards refused</span></div>
+          <div class="dec-row"><span class="dec deny">DENY</span><span class="dec-what">Impostor with another key</span><span class="dec-why">bad signature</span></div>
+          <div class="dec-row"><span class="dec deny">DENY</span><span class="dec-what">Token replayed at billing</span><span class="dec-why">wrong audience</span></div>
+          <div class="dec-row"><span class="dec deny">DENY</span><span class="dec-what">Same token after revoke</span><span class="dec-why">session ended</span></div>
+          <div class="dec-row next"><span class="dec-what">33 tests, mostly attack cases · hash-chained audit log</span></div>
+        </figure>
+      </div>
+      <div class="feature-body">
+        <span class="tag">Featured · 2026</span>
+        <h3>agentid</h3>
+        <p>Identity for AI agents. Most agents borrow a human's API key, so nobody can tell which agent did what, or stop just that one. In agentid each agent has its own key. It proves who it is and gets a five-minute token that is limited to one service and to what both the agent and the person it acts for are allowed. Tokens are tied to a session that can be revoked instantly. Services become secure by default with a single middleware call that denies any route nobody declared.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">OAuth 2.0 token exchange</span><span class="chip">JWT / Ed25519</span><span class="chip">IAM</span><span class="chip">AI agents</span><span class="chip">Security</span></div>
+        <div class="feature-links">
+          <a class="more" href="https://github.com/Ohreum-Kwon/agentid" target="_blank" rel="noopener">View on GitHub
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature reveal">
       <div class="feature-media">
         <img class="wide" src="assets/gauge-xbar.jpg" alt="Gauge X-bar control chart: a panel line's luminance drifts down and turns into alarms" loading="lazy">
         <img src="assets/gauge-ewma.jpg" alt="Gauge EWMA chart of the same drift, crossing into warnings" loading="lazy">
